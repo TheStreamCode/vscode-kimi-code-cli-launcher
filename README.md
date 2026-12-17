@@ -140,6 +140,8 @@ npm run check:security
 
 Open a GitHub issue for reproducible bugs and feature requests, or read [`SUPPORT.md`](SUPPORT.md) for the information to include. Usage questions can also be asked in GitHub Discussions. Maintenance can be supported through [GitHub Sponsors](https://github.com/sponsors/TheStreamCode).
 
+Looking for a single launcher for several coding agents? [Super CLI](https://github.com/TheStreamCode/super-cli) covers Kimi Code CLI and other agent CLIs from one VS Code sidebar.
+
 ## Contributing
 
 See [`CONTRIBUTING.md`](CONTRIBUTING.md). Pull requests must pass the required CI checks.
