@@ -102,7 +102,7 @@ The launcher does not collect telemetry, analytics, or personal data. It does no
 
 The launch command is resolved from user-level configuration only, and the extension checks `workspace.isTrusted` at execution time, so invoking the command programmatically cannot bypass Workspace Trust. The configured command is sent visibly to the integrated terminal only after trust is granted.
 
-See [`SECURITY.md`](SECURITY.md) and the dated [security review](docs/SECURITY_REVIEW.md).
+See [`SECURITY.md`](SECURITY.md) for private vulnerability reporting.
 
 ## Troubleshooting
 

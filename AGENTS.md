@@ -23,7 +23,6 @@ These instructions apply to the entire repository. This project is a deliberatel
 - `test/integration/`: Extension Host smoke test.
 - `media/`: Marketplace and toolbar artwork; preserve format, dimensions, transparency, and appearance.
 - `scripts/generate-icon.ps1`: deterministic source of `media/icon.png`; it reproduces the published 512x512 artwork byte for byte, so never edit one without the other.
-- `docs/SECURITY_REVIEW.md`: dated security review with file-and-line citations; re-verify the citations when the referenced files move.
 - `out/`, `.vscode-test/`, `node_modules/`, and `*.vsix`: generated or downloaded artifacts; do not commit them.
 
 ## Required Workflow

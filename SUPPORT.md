@@ -25,4 +25,4 @@ Use [GitHub Discussions](https://github.com/TheStreamCode/vscode-kimi-code-cli-l
 ## General or Private Contact
 
 - Website: [mikesoft.it](https://mikesoft.it)
-- Email: [info@mikesoft.it](mailto:info@mikesoft.it)
+- Email: [michael@mikesoft.it](mailto:michael@mikesoft.it)

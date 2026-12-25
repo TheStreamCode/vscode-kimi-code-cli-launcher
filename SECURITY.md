@@ -8,7 +8,7 @@ Security fixes are applied to the latest release. Confirm the current version on
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Email security concerns to info@mikesoft.it with a clear description, affected version, reproduction details, and potential impact. Do not include live credentials or unnecessary personal data. You should receive an acknowledgement within seven days; disclosure timing will be coordinated after validation.
+Email security concerns to michael@mikesoft.it with a clear description, affected version, reproduction details, and potential impact. Do not include live credentials or unnecessary personal data. You should receive an acknowledgement within seven days; disclosure timing will be coordinated after validation.
 
 ## Security Model
 
