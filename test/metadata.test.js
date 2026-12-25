@@ -195,12 +195,17 @@ test('public governance documents use consistent identity and support links', ()
   assert.match(readText('LICENSE'), /Copyright \(c\) 2026 Michael Gasperini \(Mikesoft\)/);
   assert.match(readText('TRADEMARKS.md'), /unofficial/i);
   assert.match(readText('TRADEMARKS.md'), /Moonshot AI/);
-  assert.match(readText('SECURITY.md'), /info@mikesoft\.it/);
+  assert.match(readText('SECURITY.md'), /michael@mikesoft\.it/);
   assert.match(readText('SUPPORT.md'), /vscode-kimi-code-cli-launcher\/issues/);
+  assert.match(readText('SUPPORT.md'), /michael@mikesoft\.it/);
+  assert.equal(readText('.github/CODEOWNERS').trim(), '* @TheStreamCode');
+  assert.equal(fs.existsSync(path.join(rootDir, 'docs', 'SECURITY_REVIEW.md')), false);
+  assert.doesNotMatch(readText('README.md'), /SECURITY_REVIEW/);
   assert.match(readText('CITATION.cff'), /title: "Kimi Code CLI Launcher"/);
   assert.match(readText('CITATION.cff'), /version: "0\.1\.5"/);
   assert.match(readText('CITATION.cff'), /date-released: "2026-08-08"/);
-  assert.match(readText('CHANGELOG.md'), /^## 0\.1\.5 - 2026-08-08$/m);
+  assert.match(readText('CHANGELOG.md'), /^## \[0\.1\.5\] - 2026-08-08$/m);
+  assert.match(readText('CHANGELOG.md'), /^\[0\.1\.5\]: https:\/\//m);
   assert.match(readText('AGENTS.md'), /user-level configuration only/i);
 });
 
